@@ -5,6 +5,6 @@ public class SceneLoader : MonoBehaviour
 {
     public void LoadGameScene()
     {
-        SceneManager.LoadScene("PlayerTest");
+        SceneManager.LoadScene("ทดสอบเกม 0.1");
     }
 }

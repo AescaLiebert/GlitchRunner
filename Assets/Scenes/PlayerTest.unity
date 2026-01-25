@@ -159,8 +159,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3922789483767254868, guid: 30babf7972c9ec840bb1d51865560138, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 37.86846
+      objectReference: {fileID: 0}
+    - target: {fileID: 3922789483767254868, guid: 30babf7972c9ec840bb1d51865560138, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0098
+      value: 10.0478
       objectReference: {fileID: 0}
     - target: {fileID: 3922789483767254868, guid: 30babf7972c9ec840bb1d51865560138, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1137,8 +1141,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   groundPrefab: {fileID: 8831176127148764554, guid: 30babf7972c9ec840bb1d51865560138, type: 3}
-  spawnPoint: {fileID: 1651924989}
   spawnInterval: 2
+  distanceX: 10
+  topY: 1.5
+  bottomY: -1.5
+  blocksPerSide: 3
 --- !u!4 &1651924989
 Transform:
   m_ObjectHideFlags: 0

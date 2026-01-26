@@ -573,6 +573,7 @@ GameObject:
   - component: {fileID: 981809582}
   - component: {fileID: 981809587}
   - component: {fileID: 981809588}
+  - component: {fileID: 981809589}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -746,6 +747,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gravityStrength: 1
+--- !u!95 &981809589
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 981809581}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d36c720bc6755ab46b38287f4527c368, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1216800879
 GameObject:
   m_ObjectHideFlags: 0
@@ -1209,8 +1232,7 @@ GameObject:
   - component: {fileID: 1771386281}
   - component: {fileID: 1771386280}
   m_Layer: 0
-  m_Name: "\u0E44\u0E21\u0E48\u0E21\u0E35\u0E0A\u0E37\u0E48\u0E2D 37_20260118204003
-    (1)"
+  m_Name: "\u0E09\u0E32\u0E01"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

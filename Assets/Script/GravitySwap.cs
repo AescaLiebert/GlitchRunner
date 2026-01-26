@@ -27,12 +27,12 @@ public class GravitySwap : MonoBehaviour
         if (gravityDown)
         {
             rb.gravityScale = gravityStrength;
-            transform.rotation = Quaternion.Euler(0, 0, 0);
+            transform.localScale = new Vector3(1, 1, 1);
         }
         else
         {
             rb.gravityScale = -gravityStrength;
-            transform.rotation = Quaternion.Euler(0, 0, 180);
+            transform.localScale = new Vector3(1, -1, 1);
         }
         rb.WakeUp();
     }

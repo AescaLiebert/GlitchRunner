@@ -28,6 +28,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Jump()
     {
+        
         float direction = Mathf.Sign(rb.gravityScale);
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce * direction);
     }
